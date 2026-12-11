@@ -1,0 +1,550 @@
+{
+ "n_rows": 6000,
+ "n_unique_texts": 2073,
+ "n_templates": 99,
+ "n_families": 67,
+ "families_per_class": {
+  "Axborot texnologiyalari va kommunikatsiyalari": 5,
+  "Bank faoliyati": 8,
+  "Huquqiy masalalar": 5,
+  "Ijtimoiy himoya": 6,
+  "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari": 5,
+  "Mehnat va aholi bandligi": 8,
+  "Soliqlar va jarimalar": 5,
+  "Ta'lim, fan va madaniyat": 5,
+  "Tadbirkorlik faoliyati": 5,
+  "Transport masalalari": 5,
+  "Turli masalalar": 5,
+  "Uy-joy masalalari": 5
+ },
+ "templates_per_class": {
+  "Axborot texnologiyalari va kommunikatsiyalari": 7,
+  "Bank faoliyati": 10,
+  "Huquqiy masalalar": 7,
+  "Ijtimoiy himoya": 10,
+  "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari": 8,
+  "Mehnat va aholi bandligi": 11,
+  "Soliqlar va jarimalar": 9,
+  "Ta'lim, fan va madaniyat": 8,
+  "Tadbirkorlik faoliyati": 7,
+  "Transport masalalari": 12,
+  "Turli masalalar": 5,
+  "Uy-joy masalalari": 5
+ },
+ "variant_share": 0.5493333333333333,
+ "protocolA_test_in_train": 659,
+ "protocolA_test_templates_in_train": 1.0,
+ "protocolA": {
+  "TF-IDF word + MNB": {
+   "acc": 0.9977777777777778,
+   "f1": 0.9977777283928669
+  },
+  "TF-IDF word + LR": {
+   "acc": 0.9988888888888889,
+   "f1": 0.998888839503978
+  },
+  "TF-IDF word + SVM": {
+   "acc": 0.9988888888888889,
+   "f1": 0.998888839503978
+  },
+  "TF-IDF char + SVM": {
+   "acc": 1.0,
+   "f1": 1.0
+  },
+  "TF-IDF word+char + SVM": {
+   "acc": 1.0,
+   "f1": 1.0
+  }
+ },
+ "protocolB_n": 1547,
+ "protocolB": {
+  "TF-IDF word + MNB": {
+   "acc": [
+    0.9771576712948461,
+    0.009341883863872863
+   ],
+   "f1": [
+    0.9755312674813873,
+    0.01014766722919681
+   ]
+  },
+  "TF-IDF word + LR": {
+   "acc": [
+    0.9887921494936843,
+    0.005130013027331554
+   ],
+   "f1": [
+    0.9879337856835487,
+    0.005479889224896966
+   ]
+  },
+  "TF-IDF word + SVM": {
+   "acc": [
+    0.9903003097052583,
+    0.004577747481589641
+   ],
+   "f1": [
+    0.9895692220694982,
+    0.004878796487553323
+   ]
+  },
+  "TF-IDF char + SVM": {
+   "acc": [
+    0.9991370010787487,
+    0.0014311218081360778
+   ],
+   "f1": [
+    0.9990704429920114,
+    0.0015414959083714385
+   ]
+  },
+  "TF-IDF word+char + SVM": {
+   "acc": [
+    0.9984904478546821,
+    0.002000181910158361
+   ],
+   "f1": [
+    0.9983682143083776,
+    0.002161816808219958
+   ]
+  }
+ },
+ "protocolB_templates_shared": "yes (random split of unique strings keeps template siblings across folds)",
+ "protocolC": {
+  "TF-IDF word + MNB": {
+   "acc": [
+    0.23918441483245292,
+    0.11351389037736961
+   ],
+   "f1": [
+    0.20334759699986002,
+    0.09374651240918418
+   ]
+  },
+  "TF-IDF word + LR": {
+   "acc": [
+    0.3085556892504204,
+    0.11718440569233991
+   ],
+   "f1": [
+    0.2566115196898652,
+    0.10017731062490734
+   ]
+  },
+  "TF-IDF word + SVM": {
+   "acc": [
+    0.3276179057842491,
+    0.11427002160721308
+   ],
+   "f1": [
+    0.27590013270596975,
+    0.1037575846496656
+   ]
+  },
+  "TF-IDF char + SVM": {
+   "acc": [
+    0.3246784137313547,
+    0.1588909131627182
+   ],
+   "f1": [
+    0.26090146738981634,
+    0.1317120404026953
+   ]
+  },
+  "TF-IDF word+char + SVM": {
+   "acc": [
+    0.30380682855496477,
+    0.12965055536431763
+   ],
+   "f1": [
+    0.25870222583304125,
+    0.10178116452388081
+   ]
+  }
+ },
+ "protocolC_fold_f1": {
+  "TF-IDF word + MNB": [
+   0.251597288443914,
+   0.10823062737618909,
+   0.1370469656026509,
+   0.22664808019241986,
+   0.3007141559657449,
+   0.14289498341917387,
+   0.08828802278237009,
+   0.34633591268964165,
+   0.14635838762646328,
+   0.29032044010845515,
+   0.27639733239507097,
+   0.15770316355555228,
+   0.009931129476584023,
+   0.2774522029895174,
+   0.29029526237415243
+  ],
+  "TF-IDF word + LR": [
+   0.246930916956286,
+   0.11711764050342456,
+   0.2961905718966053,
+   0.252100720318757,
+   0.3828043156513268,
+   0.23330146859558623,
+   0.1963620038296331,
+   0.40795615568992744,
+   0.15447222487452372,
+   0.29888783085059595,
+   0.3560653502575864,
+   0.21590798339038422,
+   0.034884242641780326,
+   0.2878489852682936,
+   0.3683423846232667
+  ],
+  "TF-IDF word + SVM": [
+   0.24807555676655538,
+   0.11471677591952632,
+   0.30644632743179173,
+   0.37522031626068025,
+   0.34689505205068283,
+   0.20253062948085734,
+   0.21392082460615794,
+   0.42727119280814857,
+   0.1627561660098696,
+   0.3160556730246761,
+   0.3690738488257201,
+   0.22814228959544822,
+   0.07645792509767267,
+   0.3456944784512574,
+   0.4052449342605016
+  ],
+  "TF-IDF char + SVM": [
+   0.27590521453811684,
+   0.04026610644257703,
+   0.203269679466093,
+   0.4108796997860056,
+   0.3910616643588458,
+   0.2424335005343756,
+   0.10566014109332035,
+   0.3136424834657024,
+   0.17259793968714154,
+   0.44012731879728656,
+   0.2901049930226126,
+   0.09750801005333641,
+   0.14199853818497887,
+   0.28384957418534434,
+   0.5042171472315081
+  ],
+  "TF-IDF word+char + SVM": [
+   0.30321727905396395,
+   0.05267662620603797,
+   0.30827429520221283,
+   0.31649148258764737,
+   0.31163996070916344,
+   0.28779913549386216,
+   0.16687932196250996,
+   0.3242819904737833,
+   0.16961849555536046,
+   0.3492054739677341,
+   0.38651869906430875,
+   0.16659845220858763,
+   0.0923596404197836,
+   0.24492596094308192,
+   0.4000465736475816
+  ]
+ },
+ "protocolC_template99": {
+  "TF-IDF word + MNB": {
+   "acc": [
+    0.4026756680898999,
+    0.11775390193747982
+   ],
+   "f1": [
+    0.3420732640127225,
+    0.1160414080404983
+   ]
+  },
+  "TF-IDF word + LR": {
+   "acc": [
+    0.4429645878234995,
+    0.1056672976293714
+   ],
+   "f1": [
+    0.3774247579268683,
+    0.0975772867830394
+   ]
+  },
+  "TF-IDF word + SVM": {
+   "acc": [
+    0.4637301622371101,
+    0.08779286548761268
+   ],
+   "f1": [
+    0.39470291042885214,
+    0.08281049817310643
+   ]
+  },
+  "TF-IDF char + SVM": {
+   "acc": [
+    0.4793667434702507,
+    0.08894813158617901
+   ],
+   "f1": [
+    0.4078027503923317,
+    0.09444162159577821
+   ]
+  },
+  "TF-IDF word+char + SVM": {
+   "acc": [
+    0.47301316521276016,
+    0.08998844032341345
+   ],
+   "f1": [
+    0.40163982886035854,
+    0.0875805314593298
+   ]
+  }
+ },
+ "ablation_protocolC_macroF1": {
+  "P0 raw text": {
+   "TF-IDF word + SVM": [
+    0.1595443873777537,
+    0.07694837864984283
+   ],
+   "TF-IDF char + SVM": [
+    0.16205575070261374,
+    0.09302838884294917
+   ]
+  },
+  "P1 + lowercasing": {
+   "TF-IDF word + SVM": [
+    0.20101040700439696,
+    0.08961724528336991
+   ],
+   "TF-IDF char + SVM": [
+    0.2027192849096408,
+    0.0939530638362673
+   ]
+  },
+  "P2 + apostrophe normalisation": {
+   "TF-IDF word + SVM": [
+    0.19155842317548794,
+    0.0861192621084031
+   ],
+   "TF-IDF char + SVM": [
+    0.1921989450151273,
+    0.09160462392063959
+   ]
+  },
+  "P3 + stop/discourse-word removal": {
+   "TF-IDF word + SVM": [
+    0.19453173043414684,
+    0.094709375873037
+   ],
+   "TF-IDF char + SVM": [
+    0.21231753301427198,
+    0.09822173386364497
+   ]
+  },
+  "P4 + suffix stripping (full)": {
+   "TF-IDF word + SVM": [
+    0.27590013270596975,
+    0.1037575846496656
+   ],
+   "TF-IDF char + SVM": [
+    0.26090146738981634,
+    0.1317120404026953
+   ]
+  },
+  "Original-submission cleaning": {
+   "TF-IDF word + SVM": [
+    0.20101040700439696,
+    0.08961724528336991
+   ],
+   "TF-IDF char + SVM": [
+    0.2027192849096408,
+    0.0939530638362673
+   ]
+  },
+  "Full pipeline without apos": {
+   "TF-IDF word + SVM": [
+    0.2391125766666229,
+    0.08334004405123537
+   ],
+   "TF-IDF char + SVM": [
+    0.25460658623837135,
+    0.13328052197113355
+   ]
+  },
+  "Full pipeline without stop": {
+   "TF-IDF word + SVM": [
+    0.25254319365121536,
+    0.08581448993822685
+   ],
+   "TF-IDF char + SVM": [
+    0.24637657119255243,
+    0.11220615940368477
+   ]
+  },
+  "Full pipeline without do_stem": {
+   "TF-IDF word + SVM": [
+    0.19453173043414684,
+    0.094709375873037
+   ],
+   "TF-IDF char + SVM": [
+    0.21231753301427198,
+    0.09822173386364497
+   ]
+  }
+ },
+ "vocab": {
+  "raw_lower_tokens": 1566,
+  "after_stop": 1554,
+  "after_stem": 1461,
+  "avg_words_raw": 5.397666666666667,
+  "avg_tokens_processed": 4.9725
+ },
+ "best_classic": "TF-IDF word + SVM",
+ "stats_vs_best": {
+  "TF-IDF word + MNB": {
+   "wilcoxon_p": 0.0001220703125,
+   "mcnemar_b01": 617,
+   "mcnemar_b10": 36,
+   "mcnemar_chi2": 515.1607963246554,
+   "mcnemar_p": 4.779518155079602e-114
+  },
+  "TF-IDF word + LR": {
+   "wilcoxon_p": 0.03533935546875,
+   "mcnemar_b01": 184,
+   "mcnemar_b10": 2,
+   "mcnemar_chi2": 176.13440860215053,
+   "mcnemar_p": 3.384429328619918e-40
+  },
+  "TF-IDF char + SVM": {
+   "wilcoxon_p": 0.45428466796875,
+   "mcnemar_b01": 821,
+   "mcnemar_b10": 764,
+   "mcnemar_chi2": 1.9785488958990536,
+   "mcnemar_p": 0.15954336106573652
+  },
+  "TF-IDF word+char + SVM": {
+   "wilcoxon_p": 0.30279541015625,
+   "mcnemar_b01": 510,
+   "mcnemar_b10": 314,
+   "mcnemar_chi2": 46.146844660194176,
+   "mcnemar_p": 1.0971356861982134e-11
+  }
+ },
+ "cluster_bootstrap_CI_macroF1_seed0": {
+  "TF-IDF word + MNB": [
+   0.12515644139494864,
+   0.29895475510574937
+  ],
+  "TF-IDF word + LR": [
+   0.19699553323835484,
+   0.35971084301780176
+  ],
+  "TF-IDF word + SVM": [
+   0.20961774969975255,
+   0.369976245098758
+  ],
+  "TF-IDF char + SVM": [
+   0.1928075875712186,
+   0.3967529288094028
+  ],
+  "TF-IDF word+char + SVM": [
+   0.1851121241601105,
+   0.35431841008000436
+  ]
+ },
+ "robustness": {
+  "TF-IDF word + MNB": {
+   "canonical": 0.2551775147928994,
+   "perturbed": 0.2263349514563107
+  },
+  "TF-IDF word + LR": {
+   "canonical": 0.31693786982248523,
+   "perturbed": 0.30198220064724923
+  },
+  "TF-IDF word + SVM": {
+   "canonical": 0.34122287968441817,
+   "perturbed": 0.3166464401294498
+  },
+  "TF-IDF char + SVM": {
+   "canonical": 0.3497287968441814,
+   "perturbed": 0.30430825242718446
+  },
+  "TF-IDF word+char + SVM": {
+   "canonical": 0.3005424063116371,
+   "perturbed": 0.30693770226537215
+  }
+ },
+ "n_canonical": 2704,
+ "n_perturbed": 3296,
+ "best_per_class_f1": {
+  "Axborot texnologiyalari va kommunikatsiyalari": 0.266,
+  "Bank faoliyati": 0.6424,
+  "Huquqiy masalalar": 0.0,
+  "Ijtimoiy himoya": 0.7181,
+  "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari": 0.008,
+  "Mehnat va aholi bandligi": 0.6025,
+  "Soliqlar va jarimalar": 0.5712,
+  "Ta'lim, fan va madaniyat": 0.0,
+  "Tadbirkorlik faoliyati": 0.1956,
+  "Transport masalalari": 0.0423,
+  "Turli masalalar": 0.2478,
+  "Uy-joy masalalari": 0.3782
+ },
+ "top_confusions": [
+  [
+   "Tadbirkorlik faoliyati",
+   "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari",
+   263
+  ],
+  [
+   "Axborot texnologiyalari va kommunikatsiyalari",
+   "Uy-joy masalalari",
+   236
+  ],
+  [
+   "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari",
+   "Tadbirkorlik faoliyati",
+   209
+  ],
+  [
+   "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari",
+   "Transport masalalari",
+   198
+  ],
+  [
+   "Huquqiy masalalar",
+   "Soliqlar va jarimalar",
+   191
+  ],
+  [
+   "Transport masalalari",
+   "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari",
+   150
+  ],
+  [
+   "Transport masalalari",
+   "Turli masalalar",
+   125
+  ],
+  [
+   "Huquqiy masalalar",
+   "Tadbirkorlik faoliyati",
+   124
+  ]
+ ],
+ "labels": [
+  "Axborot texnologiyalari va kommunikatsiyalari",
+  "Bank faoliyati",
+  "Huquqiy masalalar",
+  "Ijtimoiy himoya",
+  "Ishlab chiqarish, sertifikatlash va veterinariya xizmatlari",
+  "Mehnat va aholi bandligi",
+  "Soliqlar va jarimalar",
+  "Ta'lim, fan va madaniyat",
+  "Tadbirkorlik faoliyati",
+  "Transport masalalari",
+  "Turli masalalar",
+  "Uy-joy masalalari"
+ ]
+}
